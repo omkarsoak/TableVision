@@ -4,6 +4,7 @@ __pycache__/
 .vscode/
 .env
 checkpoints/
+logs/
 wandb/
 outputs/
 CLAUDE.md
